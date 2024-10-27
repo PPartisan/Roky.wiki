@@ -1,5 +1,3 @@
-# Project Setup and Running
-
 Follow these steps to prepare your environment for development and testing. Whether you're contributing code, testing features, or exploring the project, these instructions will help you start smoothly. 
 
 ## Prerequisites
