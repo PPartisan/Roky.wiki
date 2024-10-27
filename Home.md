@@ -1,5 +1,3 @@
-# Welcome to Roky
-
 **Roky** is a robust, open-source desktop chat application developed in Kotlin. Its focus is on delivering a high-quality, secure, and efficient user experience. Roky runs on all standard desktop operating systems and is designed as a terminal-based application. We aim to develop an application that meets industry standards while remaining accessible to contributors interested in collaborating on a meaningful project.
 
 ## Project Overview
