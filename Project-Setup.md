@@ -1,0 +1,65 @@
+# Project Setup and Running
+
+Follow these steps to prepare your environment for development and testing. Whether you're contributing code, testing features, or exploring the project, these instructions will help you start smoothly. 
+
+## Prerequisites
+
+1. **Git:** Ensure `git` is installed on your system. If not, download it [here](https://git-scm.com/).
+2. **IntelliJ IDEA:** We recommend using **IntelliJ IDEA (Community Edition)** with **JetBrains Toolbox** to manage updates and multiple JetBrains products. Download IntelliJ [here](https://www.jetbrains.com/idea/) (you may need to scroll down on the **Downloads** page to find the community edition).
+3. **Java Development Kit (JDK):** You may need to install JDK 17 if it does not come with your IntelliJ installation. Here is an installation guide from the [geeksforgeeks website](https://www.geeksforgeeks.org/download-and-install-java-development-kit-jdk-on-windows-mac-and-linux/).
+4. A **GitHub Account**, with SSH key set-up. You can follow [this guide to create an account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github), [this guide to create an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [this guide to add the SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
+
+## 1. Cloning the Project
+You can clone Roky via IntelliJ or the command line:
+
+### Option A: Clone via IntelliJ
+
+1. Open IntelliJ IDEA.
+2. Go to **File > New > Project from Version Control**.
+3. Paste the repository URL: `git@github.com:PPartisan/Roky.git`
+4. Select a directory and click **Clone**.
+
+### Option B: Clone via Command Line
+
+1. Open your terminal.
+2. From an appropriate directory, run the following command:
+```bash
+git clone git@github.com:PPartisan/Roky.git
+```
+3. Navigate into the project directory:
+```bash
+cd roky
+```
+
+## 2. Running the Application
+Once you have cloned the project, you can run Roky either directly from IntelliJ or from the command line using Gradle.
+
+### Option A: Run from IntelliJ
+
+1. Open the `main.kt` file and press the green "Run" symbol next to `fun main()`.
+
+### Option B: Run from Command Line
+
+1. First, build the project by running:
+```bash
+./gradlew assemble
+```
+Once assembled, you can run the application using:
+```bash
+java -jar build/libs/roky.jar
+```
+## 3. Key Technologies Used
+
+Roky currently uses the following libraries and tools:
+
+* **Lanterna:** Lightweight UI framework for text-based user interfaces.
+* **Supabase:** Backend service for authentication and database management.
+* **Koin:** Dependency injection for better code modularity.
+* **Kotlin Coroutines:** Enables asynchronous programming with concise code.
+* **JUnit5 & Kotest:** Testing frameworks for unit and integration tests.
+* **MockK:** Mocking framework for Kotlin to support unit testing.
+* **Ktor:** A framework for building asynchronous server and client applications.
+
+## Next Steps
+Once you’ve set up the project, please familiarise yourself with our Contribution Guidelines so you can understand our coding standards.
+If you encounter any issues during setup, refer to the FAQ or ask for assistance in the **WhatsApp group**.
