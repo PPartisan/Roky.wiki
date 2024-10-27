@@ -32,10 +32,10 @@ We believe in fostering a professional and welcoming project environment. Contri
 
 ## Quick Links
 
-* Getting Started
-* Project Setup and Running
-* How We Work
-* Contribution Guidelines
+* [Getting Started](https://github.com/PPartisan/Roky/wiki/Getting-Started)
+* [Project Setup](https://github.com/PPartisan/Roky/wiki/Project-Setup)
+* [How We Work](https://github.com/PPartisan/Roky/wiki/How-We-Work)
+* [Contribution Guidelines](https://github.com/PPartisan/Roky/wiki/Contributing-Guidelines)
 * Resources & Learning
 * FAQ
 * Introductions Board
