@@ -26,9 +26,9 @@ Replace `(issue_number)` with the GitHub issue number associated with the task. 
 Clear, descriptive commit messages make it easier for everyone to understand the changes and review code efficiently. Please use the following format:
 
 ```
-<issue_number>: <type> <description>
+#<issue_number>: <type> <description>
 ```
-* **Issue number:** Reference the GitHub issue number.
+* **Issue number:** Reference the GitHub issue number. Adding the `#` helps link the commit to the ticket making it easier to track the motivation behind the changes.
 * **Type:** Optionally specify a general type for your commit. For ideas, see [Conventional Commits](https://www.conventionalcommits.org/).
 * **Description:** Provide a concise, meaningful summary of the changes.
 
