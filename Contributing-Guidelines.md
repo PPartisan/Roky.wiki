@@ -35,7 +35,7 @@ Clear, descriptive commit messages make it easier for everyone to understand the
 ### Example
 
 ```bash
-42: fix corrected username validation
+#42: fix corrected username validation
 ```
 ## Code Quality and Standards
 
