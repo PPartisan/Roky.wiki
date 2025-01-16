@@ -1,3 +1,4 @@
+
 Follow these steps to prepare your environment for development and testing. Whether you're contributing code, testing features, or exploring the project, these instructions will help you start smoothly. 
 
 ## Prerequisites
@@ -28,9 +29,25 @@ git clone git@github.com:PPartisan/Roky.git
 ```bash
 cd roky
 ```
+## 2. Configuring the Application
+If you are cloning the project for the first time, you may need to specify which version of Java the project uses before you can run it. 
 
-## 2. Running the Application
-Once you have cloned the project, you can run Roky either directly from IntelliJ or from the command line using Gradle.
+### Set the Gradle JVM
+1. Navigate to **File → Settings...** (keyboard shortcut, **Ctrl + Alt + S**).
+2. From the **Settings** dialog box, navigate to **Build, Execution, Deployment → Build Tools → Gradle**.
+3. At the very bottom of the box is a **Gradle JVM** dropdown menu. From here, select _Project SDK 17_. If this does not exist, then select _Download JDK_, set the version to _17_, and the vendor to _Amazon Corretto_.
+
+### Set the Project JDK
+1. Navigate to **File → Project Structure** (keyboard shortcut, **Ctrl + Alt + Shift + S**).
+2. From the **Project** selection, click the **SDK** dropdown menu and select _17_. If this does not exist, then select _Download JDK_, set the version to _17_, and the vendor to _Amazon Corretto_.
+
+### Run a Gradle Sync
+1. On the far right of the IDE there is an icon that looks like an elephant, and hovering over it shows a "Gradle" tooltip. Press this to open the Gradle pane.
+2. From this pane, click the button on the top row, fourth from the left, which looks like a "save" or "download" icon. Hovering over this button will show a "Download Sources" tooltip.
+3. Wait for this step to complete. If running for the first time then it may take several minutes.
+
+## 3. Running the Application
+You can run Roky either directly from IntelliJ or from the command line using Gradle.
 
 ### Option A: Run from IntelliJ
 
