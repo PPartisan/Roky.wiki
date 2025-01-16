@@ -63,7 +63,7 @@ Once assembled, you can run the application using:
 ```bash
 java -jar build/libs/roky.jar
 ```
-## 3. Key Technologies Used
+## 4. Key Technologies Used
 
 Roky currently uses the following libraries and tools:
 
