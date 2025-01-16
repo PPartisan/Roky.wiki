@@ -35,11 +35,11 @@ If you are cloning the project for the first time, you may need to specify the J
 ### Set the Gradle JVM
 1. Navigate to **File → Settings...** (keyboard shortcut, **Ctrl + Alt + S**).
 2. From the **Settings** dialog box, navigate to **Build, Execution, Deployment → Build Tools → Gradle**.
-3. A **Gradle JVM** dropdown menu is at the bottom of the box. From here, select _Project SDK 17_. If this does not exist, select _Download JDK_, set the version to _17_, and the vendor to _Amazon Corretto_.
+3. A **Gradle JVM** dropdown menu is at the bottom of the box. From here, select _Project SDK 17_. If this does not exist, select _Download JDK_: set the version to _17_and the vendor to _Amazon Corretto_.
 
 ### Set the Project JDK
 1. Navigate to **File → Project Structure** (keyboard shortcut, **Ctrl + Alt + Shift + S**).
-2. From the **Project** selection, click the **SDK** dropdown menu and select _17_. If this does not exist, select _Download JDK_, set the version to _17_, and the vendor to _Amazon Corretto_.
+2. From the **Project** selection, click the **SDK** dropdown menu and select _17_. If this does not exist, select _Download JDK_ and set the version to _17_and the vendor to _Amazon Corretto_.
 
 ### Run a Gradle Sync
 1. On the far right of the IDE, there is an elephant-shaped icon. Hovering over it shows a "Gradle" tooltip. Press this to open the Gradle pane.
