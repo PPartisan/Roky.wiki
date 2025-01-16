@@ -4,7 +4,7 @@ Follow these steps to prepare your environment for development and testing. Whet
 ## Prerequisites
 
 1. **Git:** Ensure `git` is installed on your system. If not, download it [here](https://git-scm.com/).
-2. **IntelliJ IDEA:** We recommend using **IntelliJ IDEA (Community Edition)** with **JetBrains Toolbox** to manage updates and multiple JetBrains products. Download IntelliJ [here](https://www.jetbrains.com/idea/) (you may need to scroll down on the **Downloads** page to find the community edition).
+2. **IntelliJ IDEA:** We recommend using **IntelliJ IDEA (Community Edition)** with **JetBrains Toolbox** to manage updates and multiple JetBrains products. Download IntelliJ [here](https://www.jetbrains.com/idea/) (you may need to scroll down on the **Downloads** page to find the community edition). If installing the IDE with **JetBrains Toolbox**, visit [this link](https://www.jetbrains.com/toolbox-app/) instead.
 3. **Java Development Kit (JDK):** You may need to install JDK 17 if it does not come with your IntelliJ installation. Here is an installation guide from the [geeksforgeeks website](https://www.geeksforgeeks.org/download-and-install-java-development-kit-jdk-on-windows-mac-and-linux/).
 4. A **GitHub Account**, with SSH key set-up. You can follow [this guide to create an account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github), [this guide to create an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [this guide to add the SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
 
