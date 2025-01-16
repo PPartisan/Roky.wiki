@@ -27,7 +27,7 @@ git clone git@github.com:PPartisan/Roky.git
 ```
 3. Navigate into the project directory:
 ```bash
-cd roky
+cd Roky
 ```
 ## 2. Configuring the Application
 If you are cloning the project for the first time, you may need to specify which version of Java the project uses before you can run it. 
