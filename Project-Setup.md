@@ -61,8 +61,10 @@ You can run Roky directly from IntelliJ or the command line using Gradle.
 ```
 Once assembled, you can run the application using:
 ```bash
-java -jar build/libs/roky.jar
+java -jar build/libs/Roky-1.0-SNAPSHOT.jar
 ```
+Note that the name of the jar file may differ from `Roky-1.0-SNAPSHOT.jar`. Check the contents of the `build/libs` directory.
+
 ## 4. Key Technologies Used
 
 Roky currently uses the following libraries and tools:
