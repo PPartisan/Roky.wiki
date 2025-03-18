@@ -20,7 +20,7 @@ Recommend doing this using PowerShell, rather than GitBash.
 
 ________________________________________________________________________________________________________________________________________________
 
-## **Setup:**
+## **Setup**
 
 1. **Open PowerShell and run the install script to install the Scoop Command Line Installer for Windows (or copy it from the website at link (1)):**
 
@@ -80,7 +80,7 @@ _Note: The first time you start, it will take extra time because the CLI needs t
 ________________________________________________________________________________________________________________________________________________
 
 
-## **Update Supabase CLI:**
+## **Update Supabase CLI**
 
 1. **Ensure no docker containers are running, by opening PowerShell and running the following script:**
 
