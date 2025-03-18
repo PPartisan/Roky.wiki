@@ -80,7 +80,7 @@ _Note: The first time you start, it will take extra time because the CLI needs t
 ________________________________________________________________________________________________________________________________________________
 
 
-## ** To Update Supabase CLI to the latest version:**
+**## To Update Supabase CLI to the latest version:**
 
 1. **Ensure no docker containers are running, by opening PowerShell and running the following script:**
 
