@@ -83,9 +83,11 @@ To Update Supabase CLI to the latest version:
 
 1. Ensure no docker containers are running, by opening PowerShell and running the following script:
 
-`supabase db diff -f my_schema
-supabase db dump --local --data-only > supabase/seed.sql
-supabase stop --no-backup`
+`supabase db diff -f my_schema`
+
+`supabase db dump --local --data-only > supabase/seed.sql`
+
+`supabase stop --no-backup`
 
 
 2. Update Supabase CLI using Scoop:
