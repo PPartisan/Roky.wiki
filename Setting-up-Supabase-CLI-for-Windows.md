@@ -1,7 +1,7 @@
 There will be a separate page for Linux and MacOS users. This is the Supabase CLI setup for Windows users.
 
 Links: 
-(1) [Scoop Command Line Installer for Windows](Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression)
+(1) [Scoop Command-Line Installer for Windows](https://scoop.sh/)
 
 (2) [Supabase CLI Docs](https://supabase.com/docs/guides/local-development/cli/getting-started?queryGroups=platform&platform=windows)
 
@@ -20,8 +20,10 @@ Recommend doing this using PowerShell, rather than GitBash.
 Setup:
 
 1. Open PowerShell and run the install script to install the Scoop Command Line Installer for Windows (or copy it from the website at link (1)):
+
 `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression`
+
 
 -- Following the Windows instructions from link (2) --
 
@@ -30,13 +32,16 @@ Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression`
 `scoop bucket add supabase https://github.com/supabase/scoop-bucket.git
 scoop install supabase`
 
+
 3. Ensure Docker Desktop is installed correctly and you are logged in. Ensure the following settings are enabled:
 
 ![image](https://github.com/user-attachments/assets/2ddc010b-70be-4da2-8ad6-12ffc4f1f20c)
 
+
 4. Navigate to the folder you want to initialise your database in - (probably the same one to your Roky folder) e.g.:
 
 `cd "C:\Users\ry4nc\OneDrive\Documents\All Projects\Dev Projects\Coding\Roky"`
+
 
 5. Initialise Supabase:
 
