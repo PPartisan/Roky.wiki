@@ -59,6 +59,7 @@ This will create a new Supabase folder. It's safe to commit this folder to your 
 ________________________________________________________________________________________________________________________________________________
 
 Supabase CLI is now installed and ready to use.
+
 **To start and stop the local database stack, use:**
 
 `supabase start`
