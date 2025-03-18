@@ -16,7 +16,7 @@ When this is setup, you can play Roky in dev and post messages and user profiles
 
 The CLI includes the entire Supabase toolset, and a few additional images that are useful for local development (like a local SMTP server and a database diff tool). The local development environment includes Supabase Studio, a graphical interface for working with your database.
 
-Recommend doing this using PowerShell, rather than GitBash.
+Recommend doing this using PowerShell, rather than GitBash as commands won't work unless you've setup your environment variables correctly.
 
 Note: You need to have the virtualisation setting enabled in your BIOS (boot your computer and press F2 or Delete, find the setting and enable it).
 
