@@ -22,9 +22,9 @@ Setup:
 
 1. Open PowerShell and run the install script to install the Scoop Command Line Installer for Windows (or copy it from the website at link (1)):
 
-`Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+`Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
 
-Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression`
+`Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression`
 
 
 
