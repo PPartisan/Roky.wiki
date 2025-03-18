@@ -1,6 +1,7 @@
 There will be a separate page for Linux and MacOS users. This is the Supabase CLI setup for Windows users.
 
 Links: 
+
 (1) [Scoop Command-Line Installer for Windows](https://scoop.sh/)
 
 (2) [Supabase CLI Docs](https://supabase.com/docs/guides/local-development/cli/getting-started?queryGroups=platform&platform=windows)
