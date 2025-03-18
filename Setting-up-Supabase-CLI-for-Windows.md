@@ -26,7 +26,9 @@ Setup:
 Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression`
 
 
+
 -- Following the Windows instructions from link (2) --
+
 
 2. Install the Supabase CLI with Scoop:
 
