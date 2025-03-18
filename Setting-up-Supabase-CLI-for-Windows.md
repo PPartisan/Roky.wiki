@@ -1,6 +1,6 @@
 There will be a separate page for Linux and MacOS users. This is the Supabase CLI setup for Windows users.
 
-Links: 
+## **Links**
 
 (1) [Scoop Command-Line Installer for Windows](https://scoop.sh/)
 
@@ -20,9 +20,9 @@ Recommend doing this using PowerShell, rather than GitBash.
 
 ________________________________________________________________________________________________________________________________________________
 
-Setup:
+## **Setup:**
 
-1. Open PowerShell and run the install script to install the Scoop Command Line Installer for Windows (or copy it from the website at link (1)):
+1. **Open PowerShell and run the install script to install the Scoop Command Line Installer for Windows (or copy it from the website at link (1)):**
 
 `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
 
@@ -33,23 +33,23 @@ Setup:
 -- Following the Windows instructions from link (2) --
 
 
-2. Install the Supabase CLI with Scoop:
+2. **Install the Supabase CLI with Scoop**:
 
 `scoop bucket add supabase https://github.com/supabase/scoop-bucket.git
 scoop install supabase`
 
 
-3. Ensure Docker Desktop is installed correctly and you are logged in. Ensure the following settings are enabled:
+3. **Ensure Docker Desktop is installed correctly and you are logged in. Ensure the following settings are enabled:**
 
 ![image](https://github.com/user-attachments/assets/2ddc010b-70be-4da2-8ad6-12ffc4f1f20c)
 
 
-4. Navigate to the folder you want to initialise your database in - (probably the same one to your Roky folder) e.g.:
+4. **Navigate to the folder you want to initialise your database in - (probably the same one to your Roky folder) e.g.:**
 
 `cd "C:\Users\ry4nc\OneDrive\Documents\All Projects\Dev Projects\Coding\Roky"`
 
 
-5. Initialise Supabase:
+5. **Initialise Supabase:**
 
 `supabase init`
 
@@ -59,7 +59,7 @@ This will create a new Supabase folder. It's safe to commit this folder to your 
 ________________________________________________________________________________________________________________________________________________
 
 Supabase CLI is now installed and ready to use.
-To start and stop the local database stack, use:
+**To start and stop the local database stack, use:**
 
 `supabase start`
 
@@ -73,15 +73,15 @@ Once all of the Supabase services are running, you'll see output containing your
 ![image](https://github.com/user-attachments/assets/bdff0ecf-5c68-4299-a7dc-15d42e4d0f03)
 
 
-Note: The first time you start, it will take extra time because the CLI needs to download the Docker images to your local machine.
+_Note: The first time you start, it will take extra time because the CLI needs to download the Docker images to your local machine._
 
 
 ________________________________________________________________________________________________________________________________________________
 
 
-To Update Supabase CLI to the latest version:
+# ** To Update Supabase CLI to the latest version:**
 
-1. Ensure no docker containers are running, by opening PowerShell and running the following script:
+1. **Ensure no docker containers are running, by opening PowerShell and running the following script:**
 
 `supabase db diff -f my_schema`
 
@@ -90,6 +90,6 @@ To Update Supabase CLI to the latest version:
 `supabase stop --no-backup`
 
 
-2. Update Supabase CLI using Scoop:
+2. **Update Supabase CLI using Scoop:**
 
 `scoop update supabase`
