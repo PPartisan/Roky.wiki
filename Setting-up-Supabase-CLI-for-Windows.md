@@ -18,6 +18,8 @@ The CLI includes the entire Supabase toolset, and a few additional images that a
 
 Recommend doing this using PowerShell, rather than GitBash.
 
+________________________________________________________________________________________________________________________________________________
+
 Setup:
 
 1. Open PowerShell and run the install script to install the Scoop Command Line Installer for Windows (or copy it from the website at link (1)):
@@ -54,6 +56,8 @@ scoop install supabase`
 This will create a new Supabase folder. It's safe to commit this folder to your version control system.
 
 
+________________________________________________________________________________________________________________________________________________
+
 Supabase CLI is now installed and ready to use.
 To start and stop the local database stack, use:
 
@@ -71,6 +75,8 @@ Once all of the Supabase services are running, you'll see output containing your
 
 Note: The first time you start, it will take extra time because the CLI needs to download the Docker images to your local machine.
 
+
+________________________________________________________________________________________________________________________________________________
 
 
 To Update Supabase CLI to the latest version:
