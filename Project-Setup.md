@@ -68,10 +68,57 @@ You may need to enable the virtualisation setting in your BIOS. Boot your comput
 
 #### Setup
 
-1. Open PowerShell and install `Scoop` from the website at [Link 1](https://scoop.sh/):
+1. Open PowerShell and install `Scoop` from the website at [Link 1](https://scoop.sh/), or run the below commands:
 
 ```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
 ```
+2. Install Supabase CLI with Scoop (from [Link 2](https://supabase.com/docs/guides/local-development/cli/getting-started?queryGroups=platform&platform=windows)):
+```powershell
+scoop bucket add supabase htps://github.com/supabase/scoop-bucket.git
+scoop install supabase
+```
+3. Ensure Docker Desktop is installed correctly and you are logged in. Ensure the following settings are enabled:
+![Docker Desktop Configuration](https://github.com/user-attachments/assets/2ddc010b-70be-4da2-8ad6-12ffc4f1f20c)
+4. Navigate to the folder you want to initialise your database in (i.e., near to your folder containing `Roky`):
+```powershell
+`cd "C:\Users\my_username\OneDrive\Documents\Projects\Roky_Supabase"
+```
+5. Initialise Supabase. This creates a new `Supabase` folder:
+```powershell
+supabase init
+```
+#### Usage Instructions
+
+To start and stop the local database stack, use `supabase start` and `supabase stop`. Please note that Supabase can take a long time to initialise after starting it for the first time. 
+
+Whilst Supabase is running, you will see output in your terminal containing your local Supabase credentials. It will look similar to this:
+
+![image](https://github.com/user-attachments/assets/bdff0ecf-5c68-4299-a7dc-15d42e4d0f03)
+
+Open your browser and navigate to [http://localhost:54323/](http://localhost:54323/) to view your Supabase dashboard. 
+
+#### Updating Supabase CLI
+
+1. Ensure no docker containers are running. Open PowerShell and run:
+
+```powershell
+supabase db diff -f my_schema
+supabase db dump --local --data-only > supabase/seed.sql
+supabase stop --no-backup
+```
+2. Update Supabase CLI using Scoop:
+```powershell
+scoop update supabase
+```
+
+#### Troubleshooting
+
+##### "Unexpected WSL Error" on launching Docker Desktop
+
+This problem may stem from the virtualization settings in your BIOS. Reboot your computer and enter the BIOS. You usually do this by repeatedly tapping the F2 or Delete keys as your computer starts to boot, though the exact process varies by manufacturer. Look for options for enabling SVM (Secure Virtual Machine) or VT-x (Virtualisation Tech) on your BIOS configuration menu, and enable the feature. Reboot and try to open Docker Desktop again.
+
 
 ## 4. Running the Application
 You can run Roky directly from IntelliJ or the command line using Gradle.
