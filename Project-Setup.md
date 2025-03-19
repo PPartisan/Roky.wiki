@@ -50,14 +50,14 @@ If you are cloning the project for the first time, you may need to specify the J
 
 Roky uses Supabase as its backend to store user and chat message data. To simplify development and protect our production server from work on our `develop` branch, we use Supabase CLI while building features. Supabase CLI creates a local Supabase server on your development machine, which means we can use and test the behaviour of Supabase without affecting our production server. So, it is strongly recommended that all new contributors configure Supabase CLI on their development machines. The official instructions exist [here](https://supabase.com/docs/guides/local-development/cli/getting-started?queryGroups=platform&platform=windows&queryGroups=access-method&access-method=studio), and we have guides below written by Roky contributors. 
 
-If you encounter problems while following these instructions, first check this guide's [Troubleshooting](https://github.com/PPartisan/Roky/wiki/Project-Setup#troubleshooting) section. If you continue to experience problems,
-please raise an [Issue](https://github.com/PPartisan/Roky/issues) if the situation requires modifying our Wiki. Otherwise, communicate them on the [Discussions](https://github.com/PPartisan/Roky/discussions/categories/q-a) board or raise them in our WhatsApp channel. 
+If you continue to experience problems, please raise an [Issue](https://github.com/PPartisan/Roky/issues) if the situation requires modifying our Wiki. Otherwise, communicate them on the [Discussions](https://github.com/PPartisan/Roky/discussions/categories/q-a) board or raise them in our WhatsApp channel.
 
 ### Windows
 
-Supabase CLI setup instructions for Windows users. The end goal of this setup, is to be able to connect to a local version of the Supabase postgres database. When this is setup, you can play Roky in dev and post messages and user profiles into the database. The CLI includes the entire Supabase toolset and a few additional images useful for local development (like a local SMTP server and a database diff tool). The local development environment includes Supabase Studio, a graphical interface for working with your database.
+Supabase CLI setup instructions for Windows users. The end goal of this setup is to be able to connect to a local version of the Supabase Postgres database. When this is set up, you can play Roky in dev and post messages and user profiles in the database. The CLI includes the entire Supabase toolset and additional images useful for local development (like a local SMTP server and a database diff tool). The local development environment includes Supabase Studio, a graphical interface for working with your database.
 
-I recommend using PowerShell rather than GitBash, as commands won't work unless you've set your environment variables correctly.
+I recommend using PowerShell rather than GitBash, as commands won't work unless you've set your environment variables correctly. If you encounter problems following these instructions, check this guide's [Troubleshooting](https://github.com/PPartisan/Roky/wiki/Project-Setup#troubleshooting) section. If this doesn't fix your problem, you may create an [Issue](https://github.com/PPartisan/Roky/issues) if the situation requires modifying our Wiki. Otherwise, communicate them on the [Discussions](https://github.com/PPartisan/Roky/discussions/categories/q-a) board or raise them in our WhatsApp channel.
+
 #### Links
 1. [Scoop Command-Line Installer for Windows](https://scoop.sh/)
 2. [Supabase CLI Docs](https://supabase.com/docs/guides/local-development/cli/getting-started?queryGroups=platform&platform=windows)
