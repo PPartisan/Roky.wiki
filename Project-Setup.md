@@ -46,7 +46,34 @@ If you are cloning the project for the first time, you may need to specify the J
 2. From this pane, click the button in the top row, fourth from the left. It looks like a "save" or "download" icon. Hovering over this button will show a "Download Sources" tooltip.
 3. Wait for this step to complete. If you are running for the first time, it may take several minutes.
 
-## 3. Running the Application
+## 3. Setup Supabase CLI
+
+Roky uses Supabase as its backend to store user and chat message data. To simplify development and protect our production server from work on our `develop` branch, we use Supabase CLI while building features. Supabase CLI creates a local Supabase server on your development machine, which means we can use and test the behaviour of Supabase without affecting our production server. So, it is strongly recommended that all new contributors configure Supabase CLI on their development machines. The official instructions exist [here](https://supabase.com/docs/guides/local-development/cli/getting-started?queryGroups=platform&platform=windows&queryGroups=access-method&access-method=studio), and we have guides below written by Roky contributors. 
+
+If you encounter problems while following these instructions, please raise an [Issue](https://github.com/PPartisan/Roky/issues) if the situation requires modifying our Wiki. Otherwise, communicate them on the [Discussions](https://github.com/PPartisan/Roky/discussions/categories/q-a) board or raise them in our WhatsApp channel.
+
+### Windows
+
+Supabase CLI setup instructions for Windows users. The end goal of this setup, is to be able to connect to a local version of the Supabase postgres database. When this is setup, you can play Roky in dev and post messages and user profiles into the database. The CLI includes the entire Supabase toolset and a few additional images useful for local development (like a local SMTP server and a database diff tool). The local development environment includes Supabase Studio, a graphical interface for working with your database.
+
+I recommend using PowerShell rather than GitBash, as commands won't work unless you've set your environment variables correctly.
+
+You may need to enable the virtualisation setting in your BIOS. Boot your computer and press F2 or Delete; please find the setting and enable it.
+
+#### Links
+1. [Scoop Command-Line Installer for Windows](https://scoop.sh/)
+2. [Supabase CLI Docs](https://supabase.com/docs/guides/local-development/cli/getting-started?queryGroups=platform&platform=windows)
+3. [Supabase CLI Config](https://supabase.com/docs/guides/local-development/cli/config)
+4. [Supabase CLI Reference](https://supabase.com/docs/reference/cli/introduction)
+
+#### Setup
+
+1. Open PowerShell and install `Scoop` from the website at [Link 1](https://scoop.sh/):
+
+```powershell
+```
+
+## 4. Running the Application
 You can run Roky directly from IntelliJ or the command line using Gradle.
 
 ### Option A: Run from IntelliJ
@@ -65,7 +92,7 @@ java -jar build/libs/Roky-1.0-SNAPSHOT.jar
 ```
 Note that the name of the jar file may differ from `Roky-1.0-SNAPSHOT.jar`. Check the contents of the `build/libs` directory.
 
-## 4. Key Technologies Used
+## 5. Key Technologies Used
 
 Roky currently uses the following libraries and tools:
 
