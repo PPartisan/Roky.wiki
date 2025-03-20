@@ -66,7 +66,7 @@ I recommend using PowerShell rather than GitBash, as commands won't work unless 
 
 #### Setup
 
-1. Open PowerShell and install `Scoop` from the website at [Link 1](https://scoop.sh/), or run the below commands:
+1. Open PowerShell and install `Scoop` by running both lines below together, found on the website at [Link 1](https://scoop.sh/):
 
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
