@@ -160,5 +160,5 @@ curl -X POST 'http://localhost:54321/auth/v1/signup' \
 In Windows, you will need to ensure you have WSL and Ubuntu-24.04 installed, this will allow you to use bash command-line tools in your Windows environment.
 When you open WSL, if the interface shows: “docker-desktop:~#”, this means you may not have Ubuntu-24.04 installed.*
 
-6. In Supabase, navigate to the "profiles" table and you should see an entry for the user you just created. 
+5. In Supabase, navigate to the "profiles" table and you should see an entry for the user you just created. 
 ![Image](https://media.discordapp.net/attachments/1332078946497462364/1385581990358548540/image.png?ex=687246c9&is=6870f549&hm=ecf860edc75d2adb6c5cf742df3deba473675de5b11944bcd05bee3c32fa8b26&=&format=webp&quality=lossless&width=1848&height=488)
