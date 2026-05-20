@@ -61,6 +61,10 @@ To start and stop the local database stack, use `supabase start` and `supabase s
 
 Whilst Supabase is running, you will see output in your terminal containing your local Supabase credentials. It will look similar to this:
 
+![image](https://github.com/user-attachments/assets/90df2aca-f199-4324-a587-c0d27eb600db)
+
+IMPORTANT: If you're using an older version of Supabase CLI, your terminal might look like the following:
+
 ![image](https://github.com/user-attachments/assets/bdff0ecf-5c68-4299-a7dc-15d42e4d0f03)
 
 Open your browser and navigate to [http://localhost:54323/](http://localhost:54323/) to view your Supabase dashboard. 
@@ -124,19 +128,40 @@ comment on table public.messages is 'Holds individual messages sent on the app.'
 
 **![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeRp8MQCxBHMxt2AYdu5Eui4KwgjK5ICtuuXX8QfwvGIkxCwZKMUxNZVX0Bu3HLH5GA5VW8maNA7X2sthp75vcCce0e1h7y2Xe_EkyOU5OKX05x_e9aCBtGRldCgujSNflbzCgJuQ?key=EdrMeFx3ldj29sVR7R_2nA)**
 
+7. Paste the following code from the [flutter tutorial](https://supabase.com/blog/flutter-tutorial-building-a-chat-app) into the SQL Editor:
+
+```sql
+-- Function to create a new row in profiles table upon signup
+-- Also copies the username value from metadata
+create or replace function handle_new_user() returns trigger as $$
+    begin
+        insert into public.profiles(id, username)
+        values(new.id, new.raw_user_meta_data->>'username');
+
+        return new;
+    end;
+$$ language plpgsql security definer;
+
+-- Trigger to call `handle_new_user` when new user signs up
+create trigger on_auth_user_created
+    after insert on auth.users
+    for each row
+    execute function handle_new_user();
+```
+
+This will add any new users you create in Step 2 "Create a new user account" into the profiles table automatically. 
+
 ### 2. Create a new user account 
 
 1.  Navigate to [https://codepen.io/ppartisan/pen/vEYbvwG](https://codepen.io/ppartisan/pen/vEYbvwG) for the account generation tool.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfFv0FK4RpsJ6H_CYoe_LBBoZHgH8K_lfhlptukoPp-qiHnAtlXIPrCBR4ukU-F7gAw1ESYh8o-PdlH37IRDL6a1AZyUbRuvI52PtT7IyixUd76k6HgIvRE8C1JBgWTSMD_8rOIsw?key=EdrMeFx3ldj29sVR7R_2nA)
 
-2.  Enter your API key in the “API Key” box. For Supabase-CLI, this is almost certainly:
+2.  Enter your API key in the “API Key” box. The API key you need to enter here will either be the "anon_key" or the "publishable key" (depending on what version of Supabase CLI you're using).
 
-```text
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0
-```
+![image](https://github.com/user-attachments/assets/1631c480-64bf-4b9b-b410-75e6a8a9540e)
 
-Your API key appears under the `anon_key` field when you first created your Supabase-CLI instance.
+![image](https://github.com/user-attachments/assets/ecd9908a-0987-4b82-b086-40afc34b48ad)
 
 3. Press “Generate cURL”.
 
@@ -155,10 +180,10 @@ curl -X POST 'http://localhost:54321/auth/v1/signup' \
 }'
 ```
 
-*Notes on Step 4 (for Windows only):*
-
-In Windows, you will need to ensure you have WSL and Ubuntu-24.04 installed, this will allow you to use bash command-line tools in your Windows environment.
-When you open WSL, if the interface shows: “docker-desktop:~#”, this means you may not have Ubuntu-24.04 installed.*
+>Notes on Step 4 (for Windows only):
+>
+>In Windows, you will need to ensure you have WSL and Ubuntu-24.04 installed, this will allow you to use bash command-line tools in your Windows >environment.
+>When you open WSL, if the interface shows: “docker-desktop:~#”, this means you may not have Ubuntu-24.04 installed.*
 
 5. In Supabase, navigate to the "profiles" table and you should see an entry for the user you just created. 
-![Image](https://media.discordapp.net/attachments/1332078946497462364/1385581990358548540/image.png?ex=687246c9&is=6870f549&hm=ecf860edc75d2adb6c5cf742df3deba473675de5b11944bcd05bee3c32fa8b26&=&format=webp&quality=lossless&width=1848&height=488)
+
