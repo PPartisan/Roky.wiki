@@ -77,7 +77,11 @@ Distributed releases of Roky use Supabase as a backend, but for safety reasons, 
 
 _Hardcoded mocks_ refer to Roky source code that returns predetermined values for various user interactions. For example, logging in via the Login screen may "authenticate" against a list of usernames and passwords in the source code. Supabase-CLI, on the other hand, refers to an instance of Supabase designed to run locally on a contributor's computer. It captures the interactions between our app and our production server more accurately but requires more work to configure and deploy. The [Setup Supabase CLI](https://github.com/PPartisan/Roky/wiki/Project-Setup#3-setup-supabase-cli) section provides instructions on how to install and run Supabase-CLI.
 
-To switch between these two strategies, contributors may modify the constants under the `secrets.properties` file in the project root directory. To use the _Hardcoded Mocks_ strategy, set `USE_LOCAL_MOCKS=true`. To use the _Supabase-CLI_ strategy, set this same value to `false`. Note that to use _Supabase-CLI_, you must also add values for the server URL and client API key.
+To switch between these two strategies, contributors may modify the `USE_LOCAL_MOCKS` constant in the `gradle.properties` file in the project root directory. To use the _Hardcoded Mocks_ strategy, set `USE_LOCAL_MOCKS=true`. To use the _Supabase-CLI_ strategy, set this same value to `false`. 
+
+To use _Supabase-CLI_, you must also create a `secrets.properties` file in the project root directory, and add the constants `SERVER_URL` and `CLIENT_KEY` with their respective values:
+- SERVER_URL = http://127.0.0.1:54321
+- CLIENT_URL = (this will be either the 'anon_key' or 'publishable key' depending on your Supabase CLI version)
 
 ## 5. Key Technologies Used
 
