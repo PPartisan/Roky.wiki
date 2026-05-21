@@ -81,7 +81,7 @@ To switch between these two strategies, contributors may modify the `USE_LOCAL_M
 
 To use _Supabase-CLI_, you must also create a `secrets.properties` file in the project root directory, and add the constants `SERVER_URL` and `CLIENT_KEY` with their respective values:
 - SERVER_URL = http://127.0.0.1:54321
-- CLIENT_URL = (this will be either the 'anon_key' or 'publishable key' depending on your Supabase CLI version)
+- CLIENT_KEY = (this will be either the 'anon_key' or 'publishable key' depending on your Supabase CLI version)
 
 ## 5. Key Technologies Used
 
